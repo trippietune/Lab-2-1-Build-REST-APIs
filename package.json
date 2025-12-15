@@ -1,0 +1,25 @@
+{
+  "name": "lab-2-1-build-rest-apis",
+  "version": "1.0.0",
+  "description": "REST API Lab 2-1",
+  "keywords": [
+    "rest",
+    "api",
+    "express",
+    "nodejs"
+  ],
+  "license": "ISC",
+  "author": "Thanapond Buadeang",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
